@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curso de Inglês Online</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Configuration -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#8B5CF6',
+              secondary: '#DBEAFE',
+              text: '#1F2937',
+            },
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-white min-h-screen">
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-b from-blue-100 to-white pt-10 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Left/Text Content -->
+        <div class="flex flex-col items-center lg:items-start text-center lg:text-left z-10">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+            O CURSO DE <br />
+            INGLÊS ONLINE QUE <br />
+            VOCÊ BUSCA ESTÁ <br />
+            AQUI!
+          </h1>
+          <button class="bg-primary hover:bg-purple-700 text-white font-bold py-3 px-12 rounded-full shadow-lg transition-transform transform hover:scale-105 mb-8">
+            COMEÇAR
+          </button>
+          
+          <div class="flex gap-4">
+            <div class="bg-white p-4 rounded-xl shadow-md text-center w-32">
+              <span class="block text-2xl font-bold text-primary">+ 740</span>
+              <span class="text-sm text-gray-600 font-medium">Alunos</span>
+            </div>
+            <div class="bg-white p-4 rounded-xl shadow-md text-center w-32">
+              <span class="block text-2xl font-bold text-primary">20h</span>
+              <span class="text-sm text-gray-600 font-medium">Aulas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right/Image Content -->
+        <div class="relative flex justify-center items-center">
+          <!-- Decorative Elements -->
+          <div class="absolute top-0 right-10 bg-orange-400 w-16 h-20 rotate-12 rounded-lg opacity-80 animate-pulse"></div>
+          <div class="absolute top-20 left-10 bg-purple-400 w-12 h-16 -rotate-12 rounded-lg opacity-80"></div>
+          
+          <!-- Main Image -->
+          <div class="relative z-10 w-full max-w-lg">
+            <img 
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+              alt="Laptop English Course" 
+              class="rounded-xl shadow-2xl border-4 border-white w-full"
+            />
+            
+            <!-- Overlay Icon -->
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white p-4 rounded-full shadow-xl">
+               <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548 5.478A1 1 0 0111.465 19h-1.93a1 1 0 01-.997-.929l-.548-5.478z" />
+                </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Card Section -->
+    <div class="px-4 sm:px-6 lg:px-8 -mt-10 mb-20 relative z-20">
+      <div class="max-w-6xl mx-auto bg-blue-100 rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-10 shadow-lg">
+        <!-- Left Image -->
+        <div class="w-full md:w-1/3 flex justify-center md:justify-start">
+           <img 
+             src="https://images.unsplash.com/photo-1544717305-2782549b5136?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+             alt="Student holding books" 
+             class="rounded-xl shadow-md w-64 h-64 object-cover"
+           />
+        </div>
+        <!-- Right Content -->
+        <div class="w-full md:w-2/3 text-center md:text-left">
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">
+            Fornecendo cursos de <br class="hidden md:block"/>
+            inglês on-line incríveis
+          </h2>
+          <p class="text-gray-600 mb-8 max-w-xl mx-auto md:mx-0">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+            <button class="bg-primary hover:bg-purple-700 text-white font-medium py-3 px-6 rounded-lg flex items-center gap-2 transition-colors">
+              <i data-lucide="play-circle" class="w-5 h-5"></i>
+              Assista ao Vídeo
+            </button>
+            <button class="text-gray-800 font-medium py-3 px-6 rounded-lg flex items-center gap-2 hover:bg-blue-200 transition-colors border border-transparent hover:border-gray-300">
+              <i data-lucide="phone" class="w-5 h-5"></i>
+              Fale Conosco
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Premium Features Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <!-- Left Column -->
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">
+            Experiência de<br/>
+            Aprendizagem Premium
+          </h2>
+          <p class="text-gray-600 mb-8">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit. Donec bibendum turpis vitae maximus bibendum.
+          </p>
+          <div class="relative bg-blue-50 rounded-2xl p-6 shadow-sm border border-blue-100 flex flex-col items-center sm:flex-row gap-6 overflow-hidden">
+             <!-- Promo Card Content -->
+             <div class="flex-1 z-10 text-center sm:text-left">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">Curso online de<br/>Aprendizem para Todos!</h3>
+                <button class="bg-primary hover:bg-purple-700 text-white text-sm font-bold py-2 px-6 rounded-full transition-colors">
+                  COMEÇAR
+                </button>
+             </div>
+             <div class="w-32 h-32 sm:w-40 sm:h-40 rounded-full overflow-hidden border-4 border-white shadow-md z-10 shrink-0">
+                <img 
+                  src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                  alt="Happy Student" 
+                  class="w-full h-full object-cover"
+                />
+             </div>
+             <!-- Decorative blob -->
+             <div class="absolute right-0 top-0 w-32 h-full bg-blue-100 rounded-l-full opacity-50"></div>
+          </div>
+        </div>
+
+        <!-- Right Column: Feature List -->
+        <div class="space-y-8">
+            <!-- Item 1 -->
+            <div class="flex gap-4">
+               <div class="w-12 h-12 rounded-lg bg-blue-100 shrink-0"></div>
+               <div>
+                 <h4 class="text-lg font-bold text-gray-900 mb-1">Cursos on-line de especialistas</h4>
+                 <p class="text-sm text-gray-600 leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit.</p>
+               </div>
+            </div>
+            <!-- Item 2 -->
+            <div class="flex gap-4">
+               <div class="w-12 h-12 rounded-lg bg-purple-100 shrink-0"></div>
+               <div>
+                 <h4 class="text-lg font-bold text-gray-900 mb-1">Mais de 500 tópicos de alta qualidade</h4>
+                 <p class="text-sm text-gray-600 leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit.</p>
+               </div>
+            </div>
+            <!-- Item 3 -->
+            <div class="flex gap-4">
+               <div class="w-12 h-12 rounded-lg bg-blue-100 shrink-0"></div>
+               <div>
+                 <h4 class="text-lg font-bold text-gray-900 mb-1">Atualização ocasional de Aulas</h4>
+                 <p class="text-sm text-gray-600 leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit.</p>
+               </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50/50">
+      <div class="max-w-7xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">Veja Como Funciona</h2>
+        <p class="text-gray-600 mb-12 max-w-2xl mx-auto">
+          Integer suscipit justo vel iaculis scelerisque. Nam vel porta augue. Proin egestas leo magna, vel tincidunt magna laoreet eu.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+            <!-- Step 1 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col items-center">
+                <div class="w-12 h-12 text-primary mb-4 bg-purple-50 rounded-full flex items-center justify-center">
+                  <i data-lucide="pen-tool" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-bold text-gray-900 mb-2">Inscreva-se</h3>
+                <p class="text-sm text-gray-500">Integer suscipit justo vel iaculis scelerisque.</p>
+            </div>
+            <!-- Step 2 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col items-center">
+                <div class="w-12 h-12 text-primary mb-4 bg-purple-50 rounded-full flex items-center justify-center">
+                  <i data-lucide="user" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-bold text-gray-900 mb-2">Planeje-se</h3>
+                <p class="text-sm text-gray-500">Integer suscipit justo vel iaculis scelerisque.</p>
+            </div>
+            <!-- Step 3 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col items-center">
+                <div class="w-12 h-12 text-primary mb-4 bg-purple-50 rounded-full flex items-center justify-center">
+                  <i data-lucide="globe" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-bold text-gray-900 mb-2">Escolha o Curso</h3>
+                <p class="text-sm text-gray-500">Integer suscipit justo vel iaculis scelerisque.</p>
+            </div>
+            <!-- Step 4 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col items-center">
+                <div class="w-12 h-12 text-primary mb-4 bg-purple-50 rounded-full flex items-center justify-center">
+                  <i data-lucide="award" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-bold text-gray-900 mb-2">Seja Nosso Aluno</h3>
+                <p class="text-sm text-gray-500">Integer suscipit justo vel iaculis scelerisque.</p>
+            </div>
+        </div>
+
+        <button class="bg-primary hover:bg-purple-700 text-white font-bold py-3 px-10 rounded-full shadow-lg transition-transform transform hover:scale-105">
+          COMEÇAR
+        </button>
+      </div>
+    </section>
+
+    <!-- Interactive Learning Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Left Content -->
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-6">
+            Experimente a<br/>
+            aprendizagem interativa
+          </h2>
+          <p class="text-gray-600 mb-10">
+            Ut eget mattis lacus, sit amet accumsan erat. Integer suscipit justo vel iaculis scelerisque. Nam vel porta augue. Proin egestas leo magna, vel tincidunt magna laoreet eu.
+          </p>
+
+          <div class="grid grid-cols-2 gap-y-8 gap-x-4 mb-10">
+             <div>
+               <h4 class="text-xl font-bold text-blue-400 mb-2">Verificado</h4>
+               <p className="text-sm text-gray-600">Ut eget mattis lacus, sit amet accumsan erat.</p>
+             </div>
+             <div>
+               <h4 className="text-xl font-bold text-blue-400 mb-2">Poderoso</h4>
+               <p className="text-sm text-gray-600">Ut eget mattis lacus, sit amet accumsan erat.</p>
+             </div>
+             <div>
+               <h4 className="text-xl font-bold text-blue-400 mb-2">Confiável</h4>
+               <p className="text-sm text-gray-600">Ut eget mattis lacus, sit amet accumsan erat.</p>
+             </div>
+             <div>
+               <h4 className="text-xl font-bold text-blue-400 mb-2">Fácil</h4>
+               <p className="text-sm text-gray-600">Ut eget mattis lacus, sit amet accumsan erat.</p>
+             </div>
+          </div>
+
+          <button class="bg-primary hover:bg-purple-700 text-white font-bold py-3 px-10 rounded-full shadow-lg transition-transform transform hover:scale-105">
+            COMEÇAR
+          </button>
+        </div>
+
+        <!-- Right Image -->
+        <div class="flex justify-center lg:justify-end">
+          <div class="relative">
+             <div class="absolute inset-0 bg-blue-100 rounded-3xl transform rotate-3"></div>
+             <img 
+               src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+               alt="Older man pointing"
+               class="relative z-10 rounded-3xl shadow-xl w-full max-w-md object-cover h-[500px]"
+             />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Left Column: Grid -->
+        <div>
+           <h2 class="text-3xl font-bold text-gray-900 mb-4">
+             Tornando seu aprendizado mais agradável
+           </h2>
+           <p class="text-gray-600 mb-10">
+             Ut eget mattis lacus, sit amet accumsan erat. Integer suscipit justo vel iaculis scelerisque. Nam vel porta augue. Proin egestas leo magna.
+           </p>
+
+           <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-8">
+                <!-- Benefit 1 -->
+                <div>
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white mb-3">
+                      <i data-lucide="pen-tool" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">Tutor Especialista</h4>
+                    <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consec tetur adipiscing elit.</p>
+                </div>
+                <!-- Benefit 2 -->
+                <div>
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white mb-3">
+                      <i data-lucide="user" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">Acesso vitalício</h4>
+                    <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consec tetur adipiscing elit.</p>
+                </div>
+                <!-- Benefit 3 -->
+                <div>
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white mb-3">
+                      <i data-lucide="repeat" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">Material atualizado</h4>
+                    <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consec tetur adipiscing elit.</p>
+                </div>
+                <!-- Benefit 4 -->
+                <div>
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white mb-3">
+                      <i data-lucide="calendar" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">Evento Semanal</h4>
+                    <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consec tetur adipiscing elit.</p>
+                </div>
+           </div>
+
+           <button class="bg-primary hover:bg-purple-700 text-white font-bold py-3 px-10 rounded-full shadow-lg transition-transform transform hover:scale-105">
+            COMEÇAR
+          </button>
+        </div>
+
+        <!-- Right Column: Promo Card -->
+        <div class="flex justify-center items-center">
+          <div class="bg-blue-100 rounded-3xl p-6 w-full max-w-md relative overflow-hidden flex flex-col items-center text-center">
+             <h3 class="text-2xl font-bold text-gray-800 mb-6 z-10">Curso online de<br/>Aprendizem para Todos!</h3>
+             <button class="bg-primary hover:bg-purple-700 text-white font-bold py-2 px-8 rounded-full mb-6 z-10">
+               COMEÇAR
+             </button>
+             <div class="relative z-10 w-48 h-48 rounded-full overflow-hidden border-4 border-white shadow-lg">
+                <img 
+                   src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                   alt="Student with notebooks" 
+                   class="w-full h-full object-cover"
+                />
+             </div>
+             
+             <!-- Gradient Overlay -->
+             <div class="absolute inset-0 bg-gradient-to-br from-blue-200 to-transparent opacity-50"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+      <div class="max-w-7xl mx-auto text-center">
+        
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Comentários dos Nossos Clientes</h2>
+        <p class="text-gray-600 mb-12 max-w-2xl mx-auto">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit. Donec bibendum turpis vitae maximus bibendum.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Testimonial 1 -->
+            <div class="bg-white border border-gray-200 p-8 rounded-xl shadow-sm text-left hover:shadow-md transition-shadow">
+               <p class="text-gray-600 mb-6 text-sm leading-relaxed">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit. Donec bibendum turpis vitae maximus bibendum."</p>
+               <div class="flex items-center gap-4">
+                 <img src="https://picsum.photos/id/64/100/100" alt="Letícia" class="w-12 h-12 rounded-full object-cover" />
+                 <div>
+                   <h4 class="font-bold text-gray-900">Letícia</h4>
+                   <div class="flex text-yellow-400 gap-1">
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                   </div>
+                 </div>
+               </div>
+            </div>
+            <!-- Testimonial 2 -->
+            <div class="bg-white border border-gray-200 p-8 rounded-xl shadow-sm text-left hover:shadow-md transition-shadow">
+               <p class="text-gray-600 mb-6 text-sm leading-relaxed">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit. Donec bibendum turpis vitae maximus bibendum."</p>
+               <div class="flex items-center gap-4">
+                 <img src="https://picsum.photos/id/65/100/100" alt="Letícia" class="w-12 h-12 rounded-full object-cover" />
+                 <div>
+                   <h4 class="font-bold text-gray-900">Letícia</h4>
+                   <div class="flex text-yellow-400 gap-1">
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                   </div>
+                 </div>
+               </div>
+            </div>
+            <!-- Testimonial 3 -->
+            <div class="bg-white border border-gray-200 p-8 rounded-xl shadow-sm text-left hover:shadow-md transition-shadow">
+               <p class="text-gray-600 mb-6 text-sm leading-relaxed">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit. Donec bibendum turpis vitae maximus bibendum."</p>
+               <div class="flex items-center gap-4">
+                 <img src="https://picsum.photos/id/342/100/100" alt="Letícia" class="w-12 h-12 rounded-full object-cover" />
+                 <div>
+                   <h4 class="font-bold text-gray-900">Letícia</h4>
+                   <div class="flex text-yellow-400 gap-1">
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                     <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                   </div>
+                 </div>
+               </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mentors Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+      <div class="max-w-7xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Conheça nossos mentores</h2>
+        <p class="text-gray-600 mb-12 max-w-2xl mx-auto">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit. Donec bibendum turpis vitae maximus bibendum.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Mentor 1 -->
+            <div class="border border-purple-200 rounded-3xl p-6 bg-white shadow-sm hover:shadow-md transition-all">
+              <div class="w-32 h-32 mx-auto rounded-full overflow-hidden mb-4 border-2 border-purple-100">
+                <img src="https://picsum.photos/id/1005/200/200" alt="Vitor" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-gray-900">Vitor</h3>
+              <p class="text-sm text-gray-500 mb-4">Professor</p>
+              <div class="flex justify-center gap-3">
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="instagram" class="w-4 h-4"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="twitter" class="w-4 h-4"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="facebook" class="w-4 h-4"></i>
+                 </a>
+              </div>
+            </div>
+            <!-- Mentor 2 -->
+            <div class="border border-purple-200 rounded-3xl p-6 bg-white shadow-sm hover:shadow-md transition-all">
+              <div class="w-32 h-32 mx-auto rounded-full overflow-hidden mb-4 border-2 border-purple-100">
+                <img src="https://picsum.photos/id/1012/200/200" alt="Rentato" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-gray-900">Rentato</h3>
+              <p class="text-sm text-gray-500 mb-4">Professor</p>
+              <div class="flex justify-center gap-3">
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="instagram" class="w-4 h-4"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="twitter" class="w-4 h-4"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="facebook" class="w-4 h-4"></i>
+                 </a>
+              </div>
+            </div>
+            <!-- Mentor 3 -->
+            <div class="border border-purple-200 rounded-3xl p-6 bg-white shadow-sm hover:shadow-md transition-all">
+              <div class="w-32 h-32 mx-auto rounded-full overflow-hidden mb-4 border-2 border-purple-100">
+                <img src="https://picsum.photos/id/338/200/200" alt="Sandra" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-gray-900">Sandra</h3>
+              <p class="text-sm text-gray-500 mb-4">Professora</p>
+              <div class="flex justify-center gap-3">
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="instagram" class="w-4 h-4"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="twitter" class="w-4 h-4"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="facebook" class="w-4 h-4"></i>
+                 </a>
+              </div>
+            </div>
+            <!-- Mentor 4 -->
+            <div class="border border-purple-200 rounded-3xl p-6 bg-white shadow-sm hover:shadow-md transition-all">
+              <div class="w-32 h-32 mx-auto rounded-full overflow-hidden mb-4 border-2 border-purple-100">
+                <img src="https://picsum.photos/id/334/200/200" alt="Vitória" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-gray-900">Vitória</h3>
+              <p class="text-sm text-gray-500 mb-4">Professora</p>
+              <div class="flex justify-center gap-3">
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="instagram" class="w-4 h-4"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="twitter" class="w-4 h-4"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="facebook" class="w-4 h-4"></i>
+                 </a>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+      <!-- CTA Section Overlapping -->
+      <div class="max-w-4xl mx-auto px-4 relative z-10 -mb-16">
+        <div class="bg-blue-200 rounded-3xl p-10 text-center shadow-lg">
+           <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">
+             Pronto para começar a aprender?<br/>
+             Entre em contato conosco!
+           </h2>
+           <p class="text-gray-700 mb-8 max-w-xl mx-auto">
+             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla sed tincidunt velit. Donec bibendum turpis.
+           </p>
+           <div class="flex flex-col sm:flex-row justify-center gap-4">
+             <button class="bg-primary hover:bg-purple-700 text-white font-medium py-3 px-8 rounded-lg flex items-center justify-center gap-2 shadow-md transition-colors">
+               <i data-lucide="phone" class="w-5 h-5"></i>
+               Fale Conosco
+             </button>
+             <button class="bg-primary hover:bg-purple-700 text-white font-medium py-3 px-8 rounded-lg flex items-center justify-center gap-2 shadow-md transition-colors">
+               <i data-lucide="mail" class="w-5 h-5"></i>
+               Enviar Email
+             </button>
+           </div>
+        </div>
+      </div>
+
+      <!-- Main Footer Info -->
+      <div class="bg-white pt-24 pb-10 border-t border-gray-100 mt-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+           
+           <!-- Left: Brand & Social -->
+           <div class="text-center md:text-left">
+             <p class="text-gray-500 mb-6 max-w-sm mx-auto md:mx-0 text-sm leading-relaxed">
+               Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+             </p>
+             <div class="flex justify-center md:justify-start gap-4">
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="instagram" class="w-5 h-5"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="twitter" class="w-5 h-5"></i>
+                 </a>
+                 <a href="#" class="p-2 bg-purple-100 text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                   <i data-lucide="facebook" class="w-5 h-5"></i>
+                 </a>
+             </div>
+           </div>
+
+           <!-- Right: Address -->
+           <div class="text-center md:text-left">
+             <h4 class="text-lg font-bold text-gray-900 mb-6">Nosso Endereço</h4>
+             <ul class="space-y-3 text-gray-600 text-sm">
+               <li class="flex items-center justify-center md:justify-start gap-3">
+                 <i data-lucide="map-pin" class="w-5 h-5 text-primary shrink-0"></i>
+                 <span>Rua Fulano de Tal, 3335 São Paulo</span>
+               </li>
+               <li class="flex items-center justify-center md:justify-start gap-3">
+                 <i data-lucide="phone" class="w-5 h-5 text-primary shrink-0"></i>
+                 <span>(55) 55 555-5555</span>
+               </li>
+               <li class="flex items-center justify-center md:justify-start gap-3">
+                 <i data-lucide="mail" class="w-5 h-5 text-primary shrink-0"></i>
+                 <span>email@exemplo.com.br</span>
+               </li>
+               <li class="flex items-center justify-center md:justify-start gap-3">
+                 <i data-lucide="clock" class="w-5 h-5 text-primary shrink-0"></i>
+                 <span>Seg-Sext: 08 - 18 horas</span>
+               </li>
+             </ul>
+           </div>
+
+        </div>
+
+        <div class="mt-12 pt-8 border-t border-gray-100 text-center text-gray-400 text-xs">
+          TODOS OS DIREITOS PRESERVADOS | CURSOS 2022
+        </div>
+      </div>
+    </footer>
+
+    <!-- Initialize Icons -->
+    <script>
+      lucide.createIcons();
+    </script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
